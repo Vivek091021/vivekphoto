@@ -3,12 +3,32 @@
     padding: 0;
     box-sizing: border-box;
 }
+.multi-text {
+    font-size: 40px;
+    font-weight: 800;
+    text-align: center;
+    background: linear-gradient(90deg, red, orange, yellow, green, cyan, blue, purple);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-top: 10px;
+    text-shadow: none; /* optional */
+}
 
 body{
     background: #eaeaea;
     overflow-x: hidden;
     font-family: system-ui;
 }
+
+.multi-text {
+    font-size: 40px;
+    font-weight: 800;
+    text-align: center;
+    background: linear-gradient(90deg, red, orange, yellow, green, blue, purple);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
 .slider-title{
     position: absolute;
     top: 15px;
