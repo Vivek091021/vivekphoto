@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet" 
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
@@ -13,14 +12,16 @@
 </head>
 <body>
 
+<div class="slider-bg" style="background-image: url('https://i.ibb.co/NSwVv8D/img3.jpg');">
+
     <div class="container">
 
-        <!-- ⭐ NAME INSIDE SLIDER -->
         <h1 class="slider-title">Chudasama Vivek</h1>
 
         <div class="slide">
 
-            <div class="item" style="background-image: url(img/vivek2.jpg);">
+            <div class="item">
+                <img src="img/vivek2.jpg">
                 <div class="content">
                     <div class="name">Switzerland</div>
                     <div class="des">Lorem ipsum dolor sit amet consectetur.</div>
@@ -28,7 +29,8 @@
                 </div>
             </div>
 
-            <div class="item" style="background-image: url(https://i.ibb.co/jrRb11q/img2.jpg);">
+            <div class="item">
+                <img src="https://i.ibb.co/jrRb11q/img2.jpg">
                 <div class="content">
                     <div class="name">Finland</div>
                     <div class="des">Lorem ipsum dolor sit amet consectetur.</div>
@@ -36,33 +38,10 @@
                 </div>
             </div>
 
-            <div class="item" style="background-image: url(https://i.ibb.co/NSwVv8D/img3.jpg);">
+            <div class="item">
+                <img src="https://i.ibb.co/NSwVv8D/img3.jpg">
                 <div class="content">
                     <div class="name">Iceland</div>
-                    <div class="des">Lorem ipsum dolor sit amet consectetur.</div>
-                    <button>See More</button>
-                </div>
-            </div>
-
-            <div class="item" style="background-image: url(https://i.ibb.co/Bq4Q0M8/img4.jpg);">
-                <div class="content">
-                    <div class="name">Australia</div>
-                    <div class="des">Lorem ipsum dolor sit amet consectetur.</div>
-                    <button>See More</button>
-                </div>
-            </div>
-
-            <div class="item" style="background-image: url(https://i.ibb.co/jTQfmTq/img5.jpg);">
-                <div class="content">
-                    <div class="name">Netherland</div>
-                    <div class="des">Lorem ipsum dolor sit amet consectetur.</div>
-                    <button>See More</button>
-                </div>
-            </div>
-
-            <div class="item" style="background-image: url(https://i.ibb.co/RNkk6L0/img6.jpg);">
-                <div class="content">
-                    <div class="name">Ireland</div>
                     <div class="des">Lorem ipsum dolor sit amet consectetur.</div>
                     <button>See More</button>
                 </div>
@@ -76,22 +55,22 @@
         </div>
 
     </div>
+</div>
 
+<script>
+let next = document.querySelector('.next');
+let prev = document.querySelector('.prev');
 
-    <script>
-        let next = document.querySelector('.next');
-        let prev = document.querySelector('.prev');
+next.addEventListener('click', function(){
+    let items = document.querySelectorAll('.item');
+    document.querySelector('.slide').appendChild(items[0]);
+});
 
-        next.addEventListener('click', function(){
-            let items = document.querySelectorAll('.item');
-            document.querySelector('.slide').appendChild(items[0]);
-        });
-
-        prev.addEventListener('click', function(){
-            let items = document.querySelectorAll('.item');
-            document.querySelector('.slide').prepend(items[items.length - 1]);
-        });
-    </script>
+prev.addEventListener('click', function(){
+    let items = document.querySelectorAll('.item');
+    document.querySelector('.slide').prepend(items[items.length - 1]);
+});
+</script>
 
 </body>
 </html>
